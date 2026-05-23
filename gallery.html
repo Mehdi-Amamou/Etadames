@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Étadames - Galerie</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css"/>
+
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">Étadames</a>
+        <div class="menu-toggle" id="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="nav-links" id="nav-links">
+            <a href="index.html">Accueil</a>
+            <a href="gallery.html">Galerie</a>
+            <a href="apropos.html">À Propos</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="galerie">
+        <h2 class="section-title">Œuvres Abstraites</h2>
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">
+                <i class="fas fa-th"></i> Tous
+            </button>
+            <button class="filter-btn" data-filter="vertical">
+                <i class="fas fa-arrows-alt-v"></i> Format portrait
+            </button>
+            <button class="filter-btn" data-filter="horizontal">
+                <i class="fas fa-arrows-alt-h"></i> Format paysage
+            </button>
+        </div>
+
+        <div class="gallery-grid">
+            <!--vertic-->
+            <div class="artwork" data-title="Rassemblement" data-year="80x100cm" data-orientation="vertical">
+                <img src="images/rassemblement.webp" alt="rassemblement" class="artwork-img" >
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Rassemblement</h3>
+                    <p class="artwork-year">Acrylique sur toile, 80x100cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Agitation en mer" data-year="100x120cm" data-orientation="vertical">
+                <img src="images/agitation_en_mer.webp" alt="Agitation en mer" class="artwork-img">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Agitation en mer</h3>
+                    <p class="artwork-year">Acrylique sur toile, 100x120cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Il vente" data-year="100x120cm" data-orientation="vertical">
+                <img src="images/il_vente.webp" alt="Il vente" class="artwork-img">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Il vente</h3>
+                    <p class="artwork-year">Acrylique sur toile, 100x120cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Invasion" data-year="100x120cm" data-orientation="vertical">
+                <img src="images/invasion.webp" alt="Invasion" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Invasion</h3>
+                    <p class="artwork-year">Acrylique sur toile, 100x120cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Pause photos" data-year="80x100cm" data-orientation="vertical">
+                <img src="images/pause_photos.webp" alt="Pause photos" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Pause photos</h3>
+                    <p class="artwork-year">Acrylique sur toile, 80x100cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Le naufragé" data-year="60x80cm" data-orientation="vertical">
+                <img src="images/le_naufrage.webp" alt="Le naufragé" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Le naufragé</h3>
+                    <p class="artwork-year">Acrylique sur toile, 60x80cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Le bateau" data-year="60x80cm" data-orientation="vertical">
+                <img src="images/le_bateau.webp" alt="Le bateau" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Le bateau</h3>
+                    <p class="artwork-year">Acrylique sur toile, 60x80cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Paternel" data-year="80x100cm" data-orientation="vertical">
+                <img src="images/paternel.webp" alt="Paternel" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Paternel</h3>
+                    <p class="artwork-year">Acrylique sur toile, 80x100cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="L’aviateur" data-year="60x80cm" data-orientation="vertical">
+                <img src="images/l'aviateur.webp" alt="L’aviateur" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">L’aviateur</h3>
+                    <p class="artwork-year">Acrylique sur toile, 60x80cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Persévérance" data-year="70x90cm" data-orientation="vertical">
+                <img src="images/perseverance.webp" alt="Persévérance" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Persévérance</h3>
+                    <p class="artwork-year">Acrylique sur toile, 70x90cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Débarquement" data-year="70x90cm" data-orientation="vertical">
+                <img src="images/débarquement.webp" alt="Débarquement" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Débarquement</h3>
+                    <p class="artwork-year">Acrylique sur toile, 70x90cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="La jungle" data-year="60x80cm" data-orientation="vertical">
+                <img src="images/la_jungle.webp" alt="La jungle" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">La jungle</h3>
+                    <p class="artwork-year">Acrylique sur toile, 60x80cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Souvenirs 2" data-year="60x80cm" data-orientation="vertical">
+                <img src="images/souvenirs_2.webp" alt="Souvenirs 2" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Souvenirs 2</h3>
+                    <p class="artwork-year">Acrylique sur toile, 60x80cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="La fugue" data-year="80x100cm" data-orientation="vertical">
+                <img src="images/la_fugue.webp" alt="La fugue" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">La fugue</h3>
+                    <p class="artwork-year">Acrylique sur toile, 80x100cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Voyage dans l’espace" data-year="70x90cm" data-orientation="vertical">
+                <img src="images/voyage_dans_lespace.webp" alt="voyage_dans_lespace" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">voyage_dans_lespace.</h3>
+                    <p class="artwork-year">Acrylique sur toile, 70x90cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Partie de golfe" data-year="60x80cm" data-orientation="vertical">
+                <img src="images/partie_de_golfe.webp" alt="Partie de golfe" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Partie de golfe</h3>
+                    <p class="artwork-year">Acrylique sur toile, 60x80cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Le jugement" data-year="70x90cm" data-orientation="vertical">
+                <img src="images/le_jugement.webp" alt="Le jugement" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Le jugement</h3>
+                    <p class="artwork-year">Acrylique sur toile, 70x90cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Vie sur colline" data-year="100x120cm" data-orientation="vertical">
+                <img src="images/vie_sur_colline.webp" alt="Vie sur colline" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Vie sur colline</h3>
+                    <p class="artwork-year">Acrylique sur toile, 100x120cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Naufrage" data-year="60x80cm" data-orientation="vertical">
+                <img src="images/naufrage.webp" alt="Naufrage" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Naufrage</h3>
+                    <p class="artwork-year">Acrylique sur toile, 60x80cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Le retour" data-year="60x80cm" data-orientation="vertical">
+                <img src="images/le_retour.webp" alt="Le retour" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Le retour</h3>
+                    <p class="artwork-year">Acrylique sur toile, 60x80cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Soldat en permission" data-year="50x60cm" data-orientation="vertical">
+                <img src="images/soldat_en_permission.webp" alt="Soldat en permission" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Soldat en permission</h3>
+                    <p class="artwork-year">Acrylique sur toile, 50x60cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Les envahisseurs" data-year="80x100cm" data-orientation="vertical">
+                <img src="images/Les_envahisseurs.webp" alt="Les envahisseurs" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Les envahisseurs</h3>
+                    <p class="artwork-year">Acrylique sur toile, 80x100cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Elan" data-year="80x100cm" data-orientation="vertical">
+                <img src="images/elan.webp" alt="Elan" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Elan</h3>
+                    <p class="artwork-year">Acrylique sur toile, 80x100cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="L’élite" data-year="60x80cm" data-orientation="vertical">
+                <img src="images/lelite.webp" alt="L’élite" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">L’élite</h3>
+                    <p class="artwork-year">Acrylique sur toile, 60x80cm</p>
+                </div>
+            </div>
+            
+
+
+            <div class="artwork" data-title="Chaperon rouge" data-year="50x60cm" data-orientation="vertical">
+                <img src="images/Chaperon_rouge.webp" alt="Chaperon rouge" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Chaperon rouge</h3>
+                    <p class="artwork-year">Acrylique sur toile, 50x60cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="le fauteur de troubles" data-year="70x90cm" data-orientation="vertical">
+                <img src="images/le_fauteur_de_troubles.webp" alt="le fauteur de troubles" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">le fauteur de troubles</h3>
+                    <p class="artwork-year">Acrylique sur toile, 70x90cm</p>
+                </div>
+            </div>
+            
+            
+
+            <div class="artwork" data-title="Reseaux" data-year="60x80cm" data-orientation="vertical">
+                <img src="images/Reseaux.webp" alt="Reseaux" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Reseaux</h3>
+                    <p class="artwork-year">Acrylique sur toile, 60x80cm</p>
+                </div>
+            </div>
+
+            <div class="artwork" data-title="tourbillon" data-year="60x80cm" data-orientation="vertical">
+                <img src="images/tourbillon.webp" alt="tourbillon" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">tourbillon</h3>
+                    <p class="artwork-year">Acrylique sur toile, 60x80cm</p>
+                </div>
+            </div>
+
+            <div class="artwork" data-title="La foule" data-year="50x60cm" data-orientation="vertical">
+                <img src="images/La_foule.webp" alt="La foule" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">La foule</h3>
+                    <p class="artwork-year">Acrylique sur toile, 50x60cm</p>
+                </div>
+            </div>
+
+            <div class="artwork" data-title="Les danseurs a deux visages" data-year="60x80cm" data-orientation="vertical">
+                <img src="images/Les_danseurs_a_deux_visages.webp" alt="Les danseurs a deux visages" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Les danseurs a deux visages</h3>
+                    <p class="artwork-year">Acrylique sur toile, 60x80cm</p>
+                </div>
+            </div>
+
+            <div class="artwork" data-title="roméo" data-year="70x90cm" data-orientation="vertical">
+                <img src="images/roméo.webp" alt="roméo" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">roméo</h3>
+                    <p class="artwork-year">Acrylique sur toile, 70x90cm</p>
+                </div>
+            </div>
+            
+            <div class="artwork" data-title="les gardiens" data-year="80x100cm" data-orientation="vertical">
+                <img src="images/les_gardiens.webp" alt="les gardiens" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">les gardiens</h3>
+                    <p class="artwork-year">Acrylique sur toile, 80x100cm</p>
+                </div>
+            </div>
+
+           
+
+            <div class="artwork" data-title="folie" data-year="80x100cm" data-orientation="vertical">
+                <img src="images/folie.webp" alt="folie" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">folie</h3>
+                    <p class="artwork-year">Acrylique sur toile, 80x100cm</p>
+                </div>
+            </div>
+
+            <div class="artwork" data-title="Joueur de flute" data-year="60x80cm" data-orientation="vertical">
+                <img src="images/Joueur_de_flute.webp" alt="Joueur de flute" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Joueur de flute</h3>
+                    <p class="artwork-year">Acrylique sur toile, 60x80cm</p>
+                </div>
+            </div>
+            
+            <div class="artwork" data-title="Mélancolie" data-year="50x60cm" data-orientation="vertical">
+                <img src="images/Mélancolie.webp" alt="Mélancolie" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Mélancolie</h3>
+                    <p class="artwork-year">Acrylique sur toile, 50x60cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Collision" data-year="70x90cm" data-orientation="vertical">
+                <img src="images/collision.webp" alt="Collision" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Collision</h3>
+                    <p class="artwork-year">Acrylique sur toile, 70x90cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Autorité" data-year="60x80cm" data-orientation="vertical">
+                <img src="images/autorite.webp" alt="Autorité" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Autorité</h3>
+                    <p class="artwork-year">Acrylique sur toile, 60x80cm</p>
+                </div>
+            </div>
+
+            <div class="artwork" data-title="retours aux origines" data-year="80x100cm" data-orientation="vertical">
+                <img src="images/retours_aux_origines.webp" alt="retours aux origines" class="artwork-img" loading="lazy"> 
+                <div class="artwork-info">
+                    <h3 class="artwork-title">retours aux origines</h3>
+                    <p class="artwork-year">Acrylique sur toile, 80x100cm</p>
+                </div>
+            </div>
+            
+            <div class="artwork" data-title="la riviere" data-year="60x80cm" data-orientation="vertical">
+                <img src="images/la_riviere.webp" alt="la riviere" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">la riviere</h3>
+                    <p class="artwork-year">Acrylique sur toile, 60x80cm</p>
+                </div>
+            </div>
+            
+            
+            <div class="artwork" data-title="festive 1" data-year="60x80cm" data-orientation="vertical">
+                <img src="images/festive1.webp" alt="festive 1" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">festive1</h3>
+                    <p class="artwork-year">Acrylique sur toile, 60x80cm</p>
+                </div>
+            </div>
+            
+            <div class="artwork" data-title="l'attente" data-year="80x100cm" data-orientation="vertical">
+                <img src="images/l'attente.webp" alt="l'attente" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">l'attente</h3>
+                    <p class="artwork-year">Acrylique sur toile, 80x100cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="vacarme" data-year="60x80cm" data-orientation="vertical">
+                <img src="images/vacarme.webp" alt="vacarme" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">vacarme</h3>
+                    <p class="artwork-year">Acrylique sur toile, 60x80cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="eclats" data-year="80x100cm" data-orientation="vertical">
+                <img src="images/eclats.webp" alt="eclats" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">eclats</h3>
+                    <p class="artwork-year">Acrylique sur toile, 80x100cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="diversites" data-year="80x100cm" data-orientation="vertical">
+                <img src="images/diversites.webp" alt="diversites" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">diversites</h3>
+                    <p class="artwork-year">Acrylique sur toile, 80x100cm</p>
+                </div>
+            </div>
+            
+            
+
+
+            <!--horiz-->
+            <div class="artwork" data-title="Espèrance" data-year="100x80cm" data-orientation="horizontal">
+                <img src="images/esperence.webp" alt="Espèrance" class="artwork-img" >
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Espèrance</h3>
+                    <p class="artwork-year">Acrylique sur toile, 100x80cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Souvenirs" data-year="100x80cm" data-orientation="horizontal">
+                <img src="images/souvenirs.webp" alt="Souvenirs" class="artwork-img" >
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Souvenirs</h3>
+                    <p class="artwork-year">Acrylique sur toile, 100x80cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="La course" data-year="100x80cm" data-orientation="horizontal">
+                <img src="images/la_course.webp" alt="La course" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">La course</h3>
+                    <p class="artwork-year">Acrylique sur toile, 100x80cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Médina 1" data-year="100x80cm" data-orientation="horizontal">
+                <img src="images/medina_1.webp" alt="Médina 1" class="artwork-img" loading="lazy" >
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Médina 1</h3>
+                    <p class="artwork-year">Acrylique sur toile, 100x80cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Joie" data-year="80x60cm" data-orientation="horizontal">
+                <img src="images/joie.webp" alt="Joie" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Joie</h3>
+                    <p class="artwork-year">Acrylique sur toile, 80x60cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Tempête en mer" data-year="80x60cm" data-orientation="horizontal">
+                <img src="images/tempête_en_mer.webp" alt="Tempête en mer" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Tempête en mer</h3>
+                    <p class="artwork-year">Acrylique sur toile, 80x60cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Chuchotement" data-year="120x100cm" data-orientation="horizontal">
+                <img src="images/chuchotement.webp" alt="Chuchotement" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Chuchotement</h3>
+                    <p class="artwork-year">Acrylique sur toile, 120x100cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Vie citadine 1" data-year="120x100cm" data-orientation="horizontal">
+                <img src="images/vie_citadine_1.webp" alt="Vie citadine 1" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Vie citadine 1</h3>
+                    <p class="artwork-year">Acrylique sur toile, 120x100cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Les cavaliers" data-year="100x80cm" data-orientation="horizontal">
+                <img src="images/Les_cavaliers.webp" alt="Les cavaliers" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Les cavaliers</h3>
+                    <p class="artwork-year">Acrylique sur toile, 100x80cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Paysage 2" data-year="100x80cm" data-orientation="horizontal">
+                <img src="images/paysage_2.webp" alt="Paysage 2" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Paysage 2</h3>
+                    <p class="artwork-year">Acrylique sur toile, 100x80cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="l'impact" data-year="70x90cm" data-orientation="horizontal">
+                <img src="images/l'impact.webp" alt="l'impact" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">l'impact</h3>
+                    <p class="artwork-year">Acrylique sur toile,70x90cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="floraison" data-year="50x60cm" data-orientation="horizontal">
+                <img src="images/floraison.webp" alt="floraison" class="artwork-img" loading="lazy">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">floraison</h3>
+                    <p class="artwork-year">Acrylique sur toile, 50x60cm</p>
+                </div>
+            </div>
+
+            
+            
+
+
+
+            
+
+        </div>
+    </div>
+    </section>
+
+     <!-- Footer -->
+     <footer class="footer">
+        <div class="social-links">
+            <a href="https://www.instagram.com/etadames.art/" target="_blank"><i class="fab fa-instagram"></i></a>
+        </div>
+        <p class="footer-text">© 2025 Étadames - Tous droits réservés</p>
+    </footer>
+
+    <!-- Modal for artwork zoom -->
+    <div class="modal">
+        <div class="modal-content">
+            <img src="" alt="Œuvre agrandie">
+            <div class="modal-caption"></div>
+        </div>
+        <div class="modal-close">&times;</div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

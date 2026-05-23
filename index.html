@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Étadames - Art Abstrait</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">Étadames</a>
+        <div class="menu-toggle" id="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="nav-links" id="nav-links">
+            <a href="index.html">Accueil</a>
+            <a href="gallery.html">Galerie</a>
+            <a href="apropos.html">À Propos</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1>Étadames</h1>
+            <p>Une explosion de couleurs et d'émotions abstraites qui transcendent les limites de l'expression visuelle contemporaine.</p>
+            <a href="gallery.html" class="btn">Explorer la collection</a>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-preview">
+        <h2 class="section-title">Œuvres en vedette</h2>
+        <div class="cen">
+            <div class="artwork" data-title="Agitation en mer" data-year="100x120cm">
+                <img src="images/agitation_en_mer.webp" alt="Agitation en mer" class="artwork-img">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Agitation en mer</h3>
+                    <p class="artwork-year">Acrylique sur toile, 100x120cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Il vente" data-year="100x120cm">
+                <img src="images/il_vente.webp" alt="Il vente" class="artwork-img">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Il vente</h3>
+                    <p class="artwork-year">Acrylique sur toile, 100x120cm</p>
+                </div>
+            </div>
+            <div class="artwork" data-title="Invasion" data-year="100x120cm" data-orientation="vertical">
+                <img src="images/invasion.webp" alt="Invasion" class="artwork-img">
+                <div class="artwork-info">
+                    <h3 class="artwork-title">Invasion</h3>
+                    <p class="artwork-year">Acrylique sur toile, 100x120cm</p>
+                </div>
+            </div>
+        </div>
+        <br><br><a href="gallery.html" class="btn2">Toutes les œuvres</a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="social-links">
+            <a href="https://www.instagram.com/etadames.art/" target="_blank"><i class="fab fa-instagram"></i></a>
+        </div>
+        <p class="footer-text">© 2025 Étadames - Tous droits réservés</p>
+    </footer>
+
+    <!-- Modal for artwork zoom -->
+    <div class="modal">
+        <div class="modal-content">
+            <img src="" alt="Œuvre agrandie">
+            <div class="modal-caption"></div>
+        </div>
+        <div class="modal-close">&times;</div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
